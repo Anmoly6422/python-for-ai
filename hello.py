@@ -18,5 +18,26 @@ print(name)"""
 canVote= age >=18
 print(canVote)"""
 
-name = 'Anmol'
-print(f"ohhh its {name}")
+"""name = 'Anmol'
+print(f"ohhh its {name}")"""
+
+
+"""age=18
+if age>18:
+    print("Eligible to vote")
+else:
+    print("Not eligible")"""
+
+
+"""table = 6
+i=1
+#for i in range(1,11):
+while i<=10:
+    print("",table,"*",i,"=",table*i)
+    i+=1"""
+
+list=["hello",123,True,12]
+list.append("Ohhh")
+
+for i in list:
+    print(i)
