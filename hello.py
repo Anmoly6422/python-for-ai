@@ -36,8 +36,27 @@ while i<=10:
     print("",table,"*",i,"=",table*i)
     i+=1"""
 
-list=["hello",123,True,12]
+"""list=["hello",123,True,12]
 list.append("Ohhh")
 
 for i in list:
-    print(i)
+    print(i)"""
+
+    #Dictinary
+
+"""data = {
+    "name":"Anmol",
+    "age":25,
+    "city":"Kanpur"
+}
+
+data["age"]= 19
+print(data)"""
+
+#function in python 
+
+def add(a,b):
+    print( f"sum of {a} and {b} is {a+b}")
+
+add(10,5)
+add(15,3)
