@@ -55,8 +55,8 @@ print(data)"""
 
 #function in python 
 
-def add(a,b):
+"""def add(a,b):
     print( f"sum of {a} and {b} is {a+b}")
 
 add(10,5)
-add(15,3)
+add(15,3)"""
